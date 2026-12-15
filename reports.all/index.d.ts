@@ -1,6 +1,6 @@
 /**
  *  filename: index.d.ts
- *  version : 14.1.12
+ *  version : 16.1.12
  *  Copyright Syncfusion Inc. 2001 - 2026. All rights reserved.
  *  Use of this code is subject to the terms of our license.
  *  A copy of the current license can be obtained at any time by e-mailing
@@ -2240,6 +2240,16 @@ declare namespace ej {
              * @Default {false}
              */
             enableCrossAxisTooltip?: boolean;
+
+            /** Enables and disables the logging of performance metrics in the database.
+             * @Default {false}
+             */
+            logExecutionInfo?: boolean;
+
+            /** Enables and disables export queue processing. When enabled, export requests are queued and processed asynchronously.
+             * @Default {false}
+             */
+            enableBackgroundExportProcessing?: boolean;
 
             // tslint:disable:max-line-length
             /** Fires during drill through action done in report. If you want to perform any operation when a drill through action is performed, you can make use of the drillThrough event.
